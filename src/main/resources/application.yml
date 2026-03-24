@@ -1,0 +1,45 @@
+# ====================================
+# School Management API Configuration
+# ====================================
+
+spring:
+  application:
+    name: school-api
+
+  # Database Configuration
+  datasource:
+    url: jdbc:postgresql://localhost:5432/school_db
+    username: school_user
+    password: school_pass
+    driver-class-name: org.postgresql.Driver
+
+  # JPA / Hibernate Configuration
+  jpa:
+    hibernate:
+      ddl-auto: update  # Options: none, validate, update, create, create-drop
+    show-sql: true      # Show SQL queries in console
+    properties:
+      hibernate:
+        format_sql: true  # Format SQL for readability
+        dialect: org.hibernate.dialect.PostgreSQLDialect
+
+  # Jackson (JSON) Configuration
+  jackson:
+    serialization:
+      write-dates-as-timestamps: false
+    default-property-inclusion: non_null
+
+# Server Configuration
+server:
+  port: 8080
+  error:
+    include-message: always
+    include-binding-errors: always
+
+# Logging Configuration
+logging:
+  level:
+    root: INFO
+    com.school: DEBUG
+    org.springframework.web: INFO
+    org.hibernate.SQL: DEBUG
