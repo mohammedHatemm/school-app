@@ -13,7 +13,7 @@ import java.util.List;
 public interface StudentRepository  extends JpaRepository<Student,Long> {
     List<Student> findByMajor(String major);
     List<Student> findByStatus(StudentStatus status);
-    List<Student> findYear(Integer year);
+    List<Student> findByYear(Integer year);
 
     @Query("SELECT s FROM Student s WHERE s.gpa >= :minGpa")
     List<Student> findByMinGpa(Double minGpa);
