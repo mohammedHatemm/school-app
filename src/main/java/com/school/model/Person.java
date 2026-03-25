@@ -3,7 +3,7 @@ import jakarta.persistence.*;
 @Entity
 @Table(name = "person")
 @Inheritance(strategy = InheritanceType.JOINED)
-public class Person extends BaseEntity {
+public abstract class Person extends BaseEntity {
 
 
 
