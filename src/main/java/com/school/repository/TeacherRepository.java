@@ -8,7 +8,7 @@ import org.springframework.stereotype.Repository;
 import java.util.List;
 
 @Repository
-public interface TeacherPepository  extends JpaRepository<Teacher,Long> {
+public interface TeacherRepository  extends JpaRepository<Teacher,Long> {
     List<Teacher> findBySubject(String subject);
 
     List<Teacher> findByTeacherRank(TeacherRank teacherRank);
