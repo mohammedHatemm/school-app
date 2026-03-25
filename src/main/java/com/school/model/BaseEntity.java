@@ -29,10 +29,10 @@ public abstract class BaseEntity {
     public void setId(Long id) {
         this.id = id;
     }
-    public LocalDateTime getCreatedDate() {
+    public LocalDateTime getCreatedAt() {
         return createdDate;
     }
-    public void setCreatedDate(LocalDateTime createdDate) {
+    public void setCreatedAt(LocalDateTime createdDate) {
 
         this.createdDate = createdDate;
     }
@@ -40,7 +40,7 @@ public abstract class BaseEntity {
         return lastModifiedDate;
 
     }
-    public void setUpdatedAt(LocalDateTime updatedAt) {
-        this.updatedAt = updatedAt;
+    public void setLastModifiedDate(LocalDateTime lastModifiedDate) {
+        this.lastModifiedDate = lastModifiedDate;
     }
 }
