@@ -1,7 +1,7 @@
 package com.school.model;
 import jakarta.persistence.*;
 @Entity
-@Table(name = "person");
+@Table(name = "person")
 @Inheritance(strategy = InheritanceType.JOINED)
 public class Person extends BaseEntity {
 
