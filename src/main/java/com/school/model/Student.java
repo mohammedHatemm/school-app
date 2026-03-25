@@ -2,6 +2,7 @@ package com.school.model;
 
 import jakarta.persistence.*;
 
+import java.math.BigDecimal;
 import java.util.ArrayList;
 import java.util.List;
 
@@ -9,11 +10,11 @@ import java.util.List;
 
 @Table(name="students")
 
-public abstract class Student extends Person {
+public class Student extends Person {
     @Column(nullable = false)
     private String major;
     @Column(precision = 3 , scale = 2)
-    private Double gpa;
+    private BigDecimal gpa;
     private Integer year;
     @Enumerated(EnumType.STRING)
     private StudentStatus status = StudentStatus.ACTIVE;
@@ -35,14 +36,14 @@ public abstract class Student extends Person {
     }
     public void removeEnrollment(Enrollment enrollment){
         enrollments.remove(enrollment);
-        enrollment.setStudnet(null);
+        enrollment.setStudent(null);
     }
 
     public String getMajor() {
         return major;
     }
 
-    public Double getGpa() {
+    public BigDecimal getGpa() {
         return gpa;
     }
 
@@ -62,7 +63,7 @@ public abstract class Student extends Person {
         this.major = major;
     }
 
-    public void setGpa(Double gpa) {
+    public void setGpa(BigDecimal gpa) {
         this.gpa = gpa;
     }
 
