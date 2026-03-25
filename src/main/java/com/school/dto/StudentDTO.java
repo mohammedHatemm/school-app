@@ -9,7 +9,7 @@ public record StudentDTO(
         String phone,
         int age,
         String major,
-        Double gpa,
+        java.math.BigDecimal gpa,
         Integer year,
         StudentStatus status
 ) {
