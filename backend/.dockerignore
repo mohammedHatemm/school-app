@@ -1,0 +1,22 @@
+# Build output
+target/
+
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# Git
+.git/
+.gitignore
+
+# Logs
+*.log
+
+# Misc
+.DS_Store
+Thumbs.db
+
+# Docker
+docker-compose.yml
+Dockerfile
